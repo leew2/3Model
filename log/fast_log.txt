@@ -1,0 +1,500 @@
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0078 MB
+Execution time: 0.026813268661499023 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0524 MB
+Difference: 0.0072 MB
+Execution time: 0.02715611457824707 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.025995492935180664 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0080 MB
+Execution time: 0.02711653709411621 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.02565288543701172 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.0261232852935791 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0080 MB
+Execution time: 0.026222705841064453 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0524 MB
+Difference: 0.0072 MB
+Execution time: 0.026820659637451172 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.02700352668762207 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0075 MB
+Execution time: 0.027292966842651367 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.027243375778198242 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0510 MB
+Difference: 0.0084 MB
+Execution time: 0.02536630630493164 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.027208328247070312 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0074 MB
+Execution time: 0.027397632598876953 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.025606632232666016 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.02630305290222168 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0512 MB
+Difference: 0.0081 MB
+Execution time: 0.0282900333404541 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.026758432388305664 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0519 MB
+Difference: 0.0078 MB
+Execution time: 0.027243852615356445 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.026770353317260742 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.02724742889404297 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.026023387908935547 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0078 MB
+Execution time: 0.026482105255126953 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.02672600746154785 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0081 MB
+Execution time: 0.026502609252929688 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.03113102912902832 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0074 MB
+Execution time: 0.03161907196044922 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.02739238739013672 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.027745962142944336 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0524 MB
+Difference: 0.0072 MB
+Execution time: 0.026830673217773438 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.02707362174987793 seconds
+Memory usage before removing nulls: 0.0597 MB
+Memory usage after removing nulls: 0.0527 MB
+Difference: 0.0070 MB
+Execution time: 0.03284740447998047 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.0345156192779541 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0080 MB
+Execution time: 0.02759861946105957 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0081 MB
+Execution time: 0.025780439376831055 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0080 MB
+Execution time: 0.02893972396850586 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.02729034423828125 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.027953386306762695 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0081 MB
+Execution time: 0.025742292404174805 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0080 MB
+Execution time: 0.030134916305541992 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0527 MB
+Difference: 0.0070 MB
+Execution time: 0.027168989181518555 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.02805328369140625 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.02531266212463379 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.029072046279907227 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.02621912956237793 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.02872443199157715 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0074 MB
+Execution time: 0.027926921844482422 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0075 MB
+Execution time: 0.029061555862426758 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.02675938606262207 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.02950739860534668 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0519 MB
+Difference: 0.0077 MB
+Execution time: 0.028860092163085938 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0075 MB
+Execution time: 0.029577255249023438 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.026465654373168945 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0524 MB
+Difference: 0.0072 MB
+Execution time: 0.0287017822265625 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0515 MB
+Difference: 0.0079 MB
+Execution time: 0.027626752853393555 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.02659749984741211 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.026493549346923828 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0527 MB
+Difference: 0.0069 MB
+Execution time: 0.027920246124267578 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0074 MB
+Execution time: 0.027989864349365234 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.027489423751831055 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.02845168113708496 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0076 MB
+Execution time: 0.028126239776611328 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.0287473201751709 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.027756929397583008 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0527 MB
+Difference: 0.0069 MB
+Execution time: 0.03129434585571289 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0510 MB
+Difference: 0.0084 MB
+Execution time: 0.025808334350585938 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.02747631072998047 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.026463985443115234 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0510 MB
+Difference: 0.0084 MB
+Execution time: 0.02828502655029297 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0075 MB
+Execution time: 0.027889490127563477 seconds
+Memory usage before removing nulls: 0.0597 MB
+Memory usage after removing nulls: 0.0527 MB
+Difference: 0.0070 MB
+Execution time: 0.0305783748626709 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0080 MB
+Execution time: 0.027385473251342773 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.030951499938964844 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0510 MB
+Difference: 0.0084 MB
+Execution time: 0.025801658630371094 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0075 MB
+Execution time: 0.029738426208496094 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.026011943817138672 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.029338598251342773 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0076 MB
+Execution time: 0.027599096298217773 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0515 MB
+Difference: 0.0079 MB
+Execution time: 0.03146839141845703 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.027942180633544922 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.029306650161743164 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.03000926971435547 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0527 MB
+Difference: 0.0070 MB
+Execution time: 0.030335664749145508 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.02649402618408203 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0510 MB
+Difference: 0.0084 MB
+Execution time: 0.026421785354614258 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0074 MB
+Execution time: 0.027614116668701172 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.027622699737548828 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.02810215950012207 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.027691364288330078 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.0267941951751709 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0075 MB
+Execution time: 0.029399394989013672 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.028290510177612305 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0515 MB
+Difference: 0.0080 MB
+Execution time: 0.02826094627380371 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.029773950576782227 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.027420759201049805 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.028925657272338867 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.027675151824951172 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0510 MB
+Difference: 0.0084 MB
+Execution time: 0.029985427856445312 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0075 MB
+Execution time: 0.027332305908203125 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0074 MB
+Execution time: 0.03017115592956543 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0510 MB
+Difference: 0.0084 MB
+Execution time: 0.02521514892578125 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0515 MB
+Difference: 0.0079 MB
+Execution time: 0.031112194061279297 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0078 MB
+Execution time: 0.027633190155029297 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0519 MB
+Difference: 0.0077 MB
+Execution time: 0.030751466751098633 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0524 MB
+Difference: 0.0072 MB
+Execution time: 0.027325868606567383 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0075 MB
+Execution time: 0.0281827449798584 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.026226520538330078 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.029702425003051758 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.026990175247192383 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0521 MB
+Difference: 0.0074 MB
+Execution time: 0.02700352668762207 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.029722929000854492 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.027804136276245117 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.03192853927612305 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0510 MB
+Difference: 0.0084 MB
+Execution time: 0.027263402938842773 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0078 MB
+Execution time: 0.03091883659362793 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.026917219161987305 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0524 MB
+Difference: 0.0072 MB
+Execution time: 0.03419613838195801 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0510 MB
+Difference: 0.0084 MB
+Execution time: 0.027185440063476562 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0515 MB
+Difference: 0.0079 MB
+Execution time: 0.028934001922607422 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0515 MB
+Difference: 0.0080 MB
+Execution time: 0.026623010635375977 seconds
+Memory usage before removing nulls: 0.0594 MB
+Memory usage after removing nulls: 0.0513 MB
+Difference: 0.0082 MB
+Execution time: 0.02928018569946289 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.027410268783569336 seconds
+Memory usage before removing nulls: 0.0596 MB
+Memory usage after removing nulls: 0.0518 MB
+Difference: 0.0077 MB
+Execution time: 0.028018474578857422 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0079 MB
+Execution time: 0.026343107223510742 seconds
+Memory usage before removing nulls: 0.0595 MB
+Memory usage after removing nulls: 0.0516 MB
+Difference: 0.0080 MB
+Execution time: 0.0273740291595459 seconds
